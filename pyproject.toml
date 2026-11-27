@@ -1,0 +1,23 @@
+[project]
+name = "fina"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Khabbab Zakaria", email = "46716277+KhabbabZakaria@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mcp[cli]>=2.3.0",
+    "praw>=8.0.3",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "yfinance>=1.8.0",
+]
+
+[project.scripts]
+fina = "fina:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
